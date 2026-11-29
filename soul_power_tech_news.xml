@@ -11,10 +11,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 28 Nov 2026 07:04:25 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:02:49 +0000</lastBuildDate>
     <itunes:author>woojoo</itunes:author>
     <managingEditor>woojoo10@outlook.com (woojoo)</managingEditor>
-    <pubDate>Sat, 28 Nov 2026 15:03:58 +0800</pubDate>
+    <pubDate>Sun, 29 Nov 2026 15:02:02 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Tech News"/>
     </itunes:category>
@@ -5327,6 +5327,16 @@ Freedom Fuel诉讼涉400万美元，或影响市场规则。
       <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-11-28/audio.mp3" length="8265069" type="audio/mpeg"/>
       <itunes:duration>08:36</itunes:duration>
       <pubDate>Sat, 28 Nov 2026 15:03:58 +0800</pubDate>
+    </item>
+    <item>
+      <title>美对华半导体出口管制加强科技脱钩</title>
+      <description><![CDATA[科技与经济要闻：欧洲军用云事件暴露数字主权与安全脆弱，推动自主云与AI防御；全球半导体供应链重组，东南亚与中国竞争加剧；美印关税上调与贸易摩擦升级，全球制造链承压；AI平台经济崛起，数字劳动力转型，监管与人才竞争；美对华半导体出口管制加强，科技脱钩加速；亚洲能源格局向中国、印度倾斜，能源投资升温；数字货币监管推进，跨境支付与数字人民币国际化受关注； STEM人才流动加速，中国优化引才与创新生态。]]></description>
+      <itunes:author>woojoo</itunes:author>
+      <author>name='woojoo' email='woojoo10@outlook.com'</author>
+      <guid isPermaLink="false">6fbcf31e-dd9a-4cb2-873f-2c90ed5409e3</guid>
+      <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-11-29/audio.mp3" length="7037037" type="audio/mpeg"/>
+      <itunes:duration>07:19</itunes:duration>
+      <pubDate>Sun, 29 Nov 2026 15:02:02 +0800</pubDate>
     </item>
   </channel>
 </rss>
