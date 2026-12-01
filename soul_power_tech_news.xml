@@ -11,10 +11,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:03:33 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:02:54 +0000</lastBuildDate>
     <itunes:author>woojoo</itunes:author>
     <managingEditor>woojoo10@outlook.com (woojoo)</managingEditor>
-    <pubDate>Mon, 30 Nov 2026 15:03:06 +0800</pubDate>
+    <pubDate>Tue, 01 Dec 2026 15:02:24 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Tech News"/>
     </itunes:category>
@@ -5347,6 +5347,16 @@ Freedom Fuel诉讼涉400万美元，或影响市场规则。
       <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-11-30/audio.mp3" length="7652205" type="audio/mpeg"/>
       <itunes:duration>07:58</itunes:duration>
       <pubDate>Mon, 30 Nov 2026 15:03:06 +0800</pubDate>
+    </item>
+    <item>
+      <title>英伟达加强出口管控追踪高端芯片流向</title>
+      <description><![CDATA[全球科技与经济要闻：英伟达加强出口管控、追踪高端AI芯片流向；中国加强对外投资审查，半导体/AI领域受影响；美警告在华外企风险上升，合规与资产安全压力增大；中国本土AI芯片快速崛起、自研芯片提升自主可控；高端机器人出口管制重塑全球市场；美AI硬件需求激增推高贸易逆差，全球供应链再调整；韩台芯片出口暴增引发股市联动；航天领域AI算力一体化推进；AI专项债券热潮改变全球信用市场。]]></description>
+      <itunes:author>woojoo</itunes:author>
+      <author>name='woojoo' email='woojoo10@outlook.com'</author>
+      <guid isPermaLink="false">2402e382-e919-4eb2-ab08-540e0689f390</guid>
+      <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-01/audio.mp3" length="7424109" type="audio/mpeg"/>
+      <itunes:duration>07:43</itunes:duration>
+      <pubDate>Tue, 01 Dec 2026 15:02:24 +0800</pubDate>
     </item>
   </channel>
 </rss>
