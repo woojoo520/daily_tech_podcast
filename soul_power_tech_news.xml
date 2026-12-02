@@ -11,10 +11,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:02:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 07:03:26 +0000</lastBuildDate>
     <itunes:author>woojoo</itunes:author>
     <managingEditor>woojoo10@outlook.com (woojoo)</managingEditor>
-    <pubDate>Tue, 01 Dec 2026 15:02:24 +0800</pubDate>
+    <pubDate>Wed, 02 Dec 2026 15:02:44 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Tech News"/>
     </itunes:category>
@@ -5357,6 +5357,16 @@ Freedom Fuel诉讼涉400万美元，或影响市场规则。
       <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-01/audio.mp3" length="7424109" type="audio/mpeg"/>
       <itunes:duration>07:43</itunes:duration>
       <pubDate>Tue, 01 Dec 2026 15:02:24 +0800</pubDate>
+    </item>
+    <item>
+      <title>美方收紧人工智能芯片出口冲击全球算力格局</title>
+      <description><![CDATA[全球科技与经济要点：美方收紧AI芯片出口与数据中心管控，全球算力格局受冲击；AWS推出Ergo开放权重模型，推动美国产业自主与标准化。AI矿产需求激增，中美供应链博弈升级，中国在关键材料环节具优势。欧盟质疑MATCH Act，ASML跨境协作受关注；美警告中国新政提高外企风险，中美科技摩擦升级；Anthropic新模型或挑战后量子加密标准，全球网络安全提速；AI驱动制造并购潮与数据中心投资热。中国高科博览会再创纪录，全球创新资源深度对接。]]></description>
+      <itunes:author>woojoo</itunes:author>
+      <author>name='woojoo' email='woojoo10@outlook.com'</author>
+      <guid isPermaLink="false">c2767a52-1e71-4845-9542-8f4ec3debaaa</guid>
+      <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-02/audio.mp3" length="9049005" type="audio/mpeg"/>
+      <itunes:duration>09:25</itunes:duration>
+      <pubDate>Wed, 02 Dec 2026 15:02:44 +0800</pubDate>
     </item>
   </channel>
 </rss>
