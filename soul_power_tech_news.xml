@@ -11,10 +11,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 02 Dec 2026 07:03:26 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 07:03:48 +0000</lastBuildDate>
     <itunes:author>woojoo</itunes:author>
     <managingEditor>woojoo10@outlook.com (woojoo)</managingEditor>
-    <pubDate>Wed, 02 Dec 2026 15:02:44 +0800</pubDate>
+    <pubDate>Thu, 03 Dec 2026 15:03:15 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Tech News"/>
     </itunes:category>
@@ -5367,6 +5367,16 @@ Freedom Fuel诉讼涉400万美元，或影响市场规则。
       <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-02/audio.mp3" length="9049005" type="audio/mpeg"/>
       <itunes:duration>09:25</itunes:duration>
       <pubDate>Wed, 02 Dec 2026 15:02:44 +0800</pubDate>
+    </item>
+    <item>
+      <title>美拟全面禁华车企冲击全球供应链</title>
+      <description><![CDATA[本期全球科技与经济要闻速览：美议会拟全面禁华车企及相关技术，冲击供应链；八大科技巨头警示AI或破解主流加密，推动后AI加密标准升级；Nvidia出口管控成美中芯片焦点；数据中心投资突破千亿美元，AI算力与绿色定价成新趋势；Nyrstar停产加剧锌供给紧张，中国出口机会上升；绿能碳标交易推动AI算力市场变革；股市因AI监管预期波动；高盛设6.2亿美元AI增长基金；FINMA警示AI金融犯罪风险上升，需加强风控；产业升级持续影响全球贸易，中国影响力持续扩大。]]></description>
+      <itunes:author>woojoo</itunes:author>
+      <author>name='woojoo' email='woojoo10@outlook.com'</author>
+      <guid isPermaLink="false">9897f837-9aec-40bc-ac05-90329cdb58a7</guid>
+      <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-03/audio.mp3" length="7937901" type="audio/mpeg"/>
+      <itunes:duration>08:16</itunes:duration>
+      <pubDate>Thu, 03 Dec 2026 15:03:15 +0800</pubDate>
     </item>
   </channel>
 </rss>
