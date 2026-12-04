@@ -11,10 +11,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 03 Dec 2026 07:03:48 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:04:52 +0000</lastBuildDate>
     <itunes:author>woojoo</itunes:author>
     <managingEditor>woojoo10@outlook.com (woojoo)</managingEditor>
-    <pubDate>Thu, 03 Dec 2026 15:03:15 +0800</pubDate>
+    <pubDate>Fri, 04 Dec 2026 15:04:26 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Tech News"/>
     </itunes:category>
@@ -5377,6 +5377,16 @@ Freedom Fuel诉讼涉400万美元，或影响市场规则。
       <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-03/audio.mp3" length="7937901" type="audio/mpeg"/>
       <itunes:duration>08:16</itunes:duration>
       <pubDate>Thu, 03 Dec 2026 15:03:15 +0800</pubDate>
+    </item>
+    <item>
+      <title>美方再收紧人工智能芯片出口重塑全球格局</title>
+      <description><![CDATA[要闻速览：黄仁勋在美参院就对华出口管制与芯片走私等议题受质询，凸显中美科技竞争与全球供应链风险；美方再收紧AI芯片出口，重塑全球格局；中国本土芯片在高压中谋求自研突破；铜价与AI安全等因素引发全球金融与大宗商品波动。]]></description>
+      <itunes:author>woojoo</itunes:author>
+      <author>name='woojoo' email='woojoo10@outlook.com'</author>
+      <guid isPermaLink="false">f3fc3b5b-109c-4b80-8578-ae8cece921b8</guid>
+      <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-04/audio.mp3" length="6856749" type="audio/mpeg"/>
+      <itunes:duration>07:08</itunes:duration>
+      <pubDate>Fri, 04 Dec 2026 15:04:26 +0800</pubDate>
     </item>
   </channel>
 </rss>
