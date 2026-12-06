@@ -11,10 +11,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 05 Dec 2026 07:05:54 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:02:56 +0000</lastBuildDate>
     <itunes:author>woojoo</itunes:author>
     <managingEditor>woojoo10@outlook.com (woojoo)</managingEditor>
-    <pubDate>Sat, 05 Dec 2026 15:05:15 +0800</pubDate>
+    <pubDate>Sun, 06 Dec 2026 15:02:18 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Tech News"/>
     </itunes:category>
@@ -5397,6 +5397,16 @@ Freedom Fuel诉讼涉400万美元，或影响市场规则。
       <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-05/audio.mp3" length="6464493" type="audio/mpeg"/>
       <itunes:duration>06:43</itunes:duration>
       <pubDate>Sat, 05 Dec 2026 15:05:15 +0800</pubDate>
+    </item>
+    <item>
+      <title>印度宣布近两百亿美元半导体战略冲击供应链</title>
+      <description><![CDATA[全球要闻速览：芯片格局再变，EUV量产提速，SMIC因专利壁垒承压。苹果推出RISC-V工具包，设计多元化。GPT-62027上线，全球落地。OPEC+俄方减产致油价上涨，中国加速能源转型。印度宣布近200亿美元半导体战略，冲击全球供应链。中国对英特尔/WD启动反垄断调查。]]></description>
+      <itunes:author>woojoo</itunes:author>
+      <author>name='woojoo' email='woojoo10@outlook.com'</author>
+      <guid isPermaLink="false">9dde8c25-6574-4f19-8d9e-d186d911a99e</guid>
+      <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-06/audio.mp3" length="6025005" type="audio/mpeg"/>
+      <itunes:duration>06:16</itunes:duration>
+      <pubDate>Sun, 06 Dec 2026 15:02:18 +0800</pubDate>
     </item>
   </channel>
 </rss>
