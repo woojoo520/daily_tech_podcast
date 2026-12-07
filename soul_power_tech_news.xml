@@ -11,10 +11,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 06 Dec 2026 07:02:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:03:37 +0000</lastBuildDate>
     <itunes:author>woojoo</itunes:author>
     <managingEditor>woojoo10@outlook.com (woojoo)</managingEditor>
-    <pubDate>Sun, 06 Dec 2026 15:02:18 +0800</pubDate>
+    <pubDate>Mon, 07 Dec 2026 15:02:56 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Tech News"/>
     </itunes:category>
@@ -5407,6 +5407,16 @@ Freedom Fuel诉讼涉400万美元，或影响市场规则。
       <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-06/audio.mp3" length="6025005" type="audio/mpeg"/>
       <itunes:duration>06:16</itunes:duration>
       <pubDate>Sun, 06 Dec 2026 15:02:18 +0800</pubDate>
+    </item>
+    <item>
+      <title>全球云安防迎来后量子加密变革</title>
+      <description><![CDATA[今日要点：CXMT启动HBM3E生产并供样，若年底新厂上线、良率提升，将缓解中国AI算力瓶颈并加剧中美半导体竞争。中国制造业全球份额升至30%，贸易顺差预计超万亿美元，全球格局受冲击。OpenAI与Anthropic宣布转向后量子加密，金融与云安全生态将迎重大变革。]]></description>
+      <itunes:author>woojoo</itunes:author>
+      <author>name='woojoo' email='woojoo10@outlook.com'</author>
+      <guid isPermaLink="false">60966038-a31c-4b8d-85a1-18a81dbb6669</guid>
+      <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-07/audio.mp3" length="8056557" type="audio/mpeg"/>
+      <itunes:duration>08:23</itunes:duration>
+      <pubDate>Mon, 07 Dec 2026 15:02:56 +0800</pubDate>
     </item>
   </channel>
 </rss>
