@@ -11,10 +11,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:04:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:03:44 +0000</lastBuildDate>
     <itunes:author>woojoo</itunes:author>
     <managingEditor>woojoo10@outlook.com (woojoo)</managingEditor>
-    <pubDate>Tue, 08 Dec 2026 15:03:42 +0800</pubDate>
+    <pubDate>Wed, 09 Dec 2026 15:03:11 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Tech News"/>
     </itunes:category>
@@ -5427,6 +5427,16 @@ Freedom Fuel诉讼涉400万美元，或影响市场规则。
       <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-08/audio.mp3" length="8939565" type="audio/mpeg"/>
       <itunes:duration>09:18</itunes:duration>
       <pubDate>Tue, 08 Dec 2026 15:03:42 +0800</pubDate>
+    </item>
+    <item>
+      <title>美拟强化对华英伟达芯片光刻机出口管制</title>
+      <description><![CDATA[美拟新出口管制，强化对华Nvidia芯片与光刻机控制，推动全球供应链分化；欧盟力推降低对中国原材料依赖，推动本地矿产与新能源材料产能；Nvidia对华断流与华为算力崛起并存，存储芯片价格回落、内存周期拐点显现；美对华贸易逆差扩大并拟定2027关税，全球产业链受冲击；全球AI/半导体脱钩趋势加速，晶圆产能分布日趋多元。]]></description>
+      <itunes:author>woojoo</itunes:author>
+      <author>name='woojoo' email='woojoo10@outlook.com'</author>
+      <guid isPermaLink="false">44a5d69f-9b57-495c-b96e-0b65c29d00ee</guid>
+      <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-09/audio.mp3" length="9296685" type="audio/mpeg"/>
+      <itunes:duration>09:40</itunes:duration>
+      <pubDate>Wed, 09 Dec 2026 15:03:11 +0800</pubDate>
     </item>
   </channel>
 </rss>
