@@ -11,10 +11,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 07:04:52 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:03:36 +0000</lastBuildDate>
     <itunes:author>woojoo</itunes:author>
     <managingEditor>woojoo10@outlook.com (woojoo)</managingEditor>
-    <pubDate>Thu, 10 Dec 2026 15:04:17 +0800</pubDate>
+    <pubDate>Fri, 11 Dec 2026 15:03:09 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Tech News"/>
     </itunes:category>
@@ -5447,6 +5447,16 @@ Freedom Fuel诉讼涉400万美元，或影响市场规则。
       <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-10/audio.mp3" length="8534061" type="audio/mpeg"/>
       <itunes:duration>08:53</itunes:duration>
       <pubDate>Thu, 10 Dec 2026 15:04:17 +0800</pubDate>
+    </item>
+    <item>
+      <title>美防务法收紧对华芯片汽车出口扰全球链路</title>
+      <description><![CDATA[全球要闻聚焦：G20就全球贸易与AI供应链重塑，中国成本优势仍关键；美国防务法全面收紧对华汽车与芯片出口，扰动全球链路。AI格局变化，中国模型优势下降，芯片制造受出口管制制约。Stellantis推供应链透明，核能扩张为低碳制造带来利好，Toyota与中国半导体深度协作。全球资本继续涌向科技股，全球市场波动加大。]]></description>
+      <itunes:author>woojoo</itunes:author>
+      <author>name='woojoo' email='woojoo10@outlook.com'</author>
+      <guid isPermaLink="false">38a4c604-65a9-4ba7-8a1d-98db3793db76</guid>
+      <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-11/audio.mp3" length="8029485" type="audio/mpeg"/>
+      <itunes:duration>08:21</itunes:duration>
+      <pubDate>Fri, 11 Dec 2026 15:03:09 +0800</pubDate>
     </item>
   </channel>
 </rss>
