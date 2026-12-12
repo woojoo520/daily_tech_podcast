@@ -11,10 +11,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 11 Dec 2026 07:03:36 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:02:55 +0000</lastBuildDate>
     <itunes:author>woojoo</itunes:author>
     <managingEditor>woojoo10@outlook.com (woojoo)</managingEditor>
-    <pubDate>Fri, 11 Dec 2026 15:03:09 +0800</pubDate>
+    <pubDate>Sat, 12 Dec 2026 15:02:25 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Tech News"/>
     </itunes:category>
@@ -5457,6 +5457,16 @@ Freedom Fuel诉讼涉400万美元，或影响市场规则。
       <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-11/audio.mp3" length="8029485" type="audio/mpeg"/>
       <itunes:duration>08:21</itunes:duration>
       <pubDate>Fri, 11 Dec 2026 15:03:09 +0800</pubDate>
+    </item>
+    <item>
+      <title>中国或掌控半成熟芯片产能</title>
+      <description><![CDATA[要闻速览：美方延长中美贸易休战并将于G20佛州会谈，缓解全球供应链与高科技对抗。地缘压力下，全球芯片格局再变，中国可能在后续掌控近半成熟产能；Broadcom跃居AI芯片龙头，取代Nvidia。阿布扎比成全球AI与资本枢纽，东盟对华投资增多但监管风险上升。工业自动化与物理AI推动制造升级，中国制造业迎新机遇。]]></description>
+      <itunes:author>woojoo</itunes:author>
+      <author>name='woojoo' email='woojoo10@outlook.com'</author>
+      <guid isPermaLink="false">a870e633-ece5-4698-9af6-96499e1e8c0f</guid>
+      <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-12/audio.mp3" length="6451245" type="audio/mpeg"/>
+      <itunes:duration>06:43</itunes:duration>
+      <pubDate>Sat, 12 Dec 2026 15:02:25 +0800</pubDate>
     </item>
   </channel>
 </rss>
