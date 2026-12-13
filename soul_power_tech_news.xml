@@ -11,10 +11,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 07:02:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 07:03:03 +0000</lastBuildDate>
     <itunes:author>woojoo</itunes:author>
     <managingEditor>woojoo10@outlook.com (woojoo)</managingEditor>
-    <pubDate>Sat, 12 Dec 2026 15:02:25 +0800</pubDate>
+    <pubDate>Sun, 13 Dec 2026 15:02:23 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Tech News"/>
     </itunes:category>
@@ -5467,6 +5467,16 @@ Freedom Fuel诉讼涉400万美元，或影响市场规则。
       <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-12/audio.mp3" length="6451245" type="audio/mpeg"/>
       <itunes:duration>06:43</itunes:duration>
       <pubDate>Sat, 12 Dec 2026 15:02:25 +0800</pubDate>
+    </item>
+    <item>
+      <title>英伟达对华出口调查升温半导体安全担忧</title>
+      <description><![CDATA[本日全球科技与经济要闻：人工智能驱动的赛博攻击激增，全球供应链与金融市场受压；中美汽车与科技供应链博弈升级，拟议法案可能冲击中国；美联储再度加息引发全球股市波动；Nvidia对华出口调查升温，半导体安全担忧加剧；中国稀土储量被新估算显著领先，全球供应链关注；加拿大-印度CEPA推动高科技与矿产合作；AI数据服务监管讨论升温，GITEX 2026展现工业AI落地；副总统JD Vance倡议将AI红利惠及劳动者。]]></description>
+      <itunes:author>woojoo</itunes:author>
+      <author>name='woojoo' email='woojoo10@outlook.com'</author>
+      <guid isPermaLink="false">9b573267-26bf-43ac-b4d6-a5fa2a156f56</guid>
+      <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-13/audio.mp3" length="7082541" type="audio/mpeg"/>
+      <itunes:duration>07:22</itunes:duration>
+      <pubDate>Sun, 13 Dec 2026 15:02:23 +0800</pubDate>
     </item>
   </channel>
 </rss>
