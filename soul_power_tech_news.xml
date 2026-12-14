@@ -11,10 +11,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 13 Dec 2026 07:03:03 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:03:21 +0000</lastBuildDate>
     <itunes:author>woojoo</itunes:author>
     <managingEditor>woojoo10@outlook.com (woojoo)</managingEditor>
-    <pubDate>Sun, 13 Dec 2026 15:02:23 +0800</pubDate>
+    <pubDate>Mon, 14 Dec 2026 15:02:45 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Tech News"/>
     </itunes:category>
@@ -5477,6 +5477,16 @@ Freedom Fuel诉讼涉400万美元，或影响市场规则。
       <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-13/audio.mp3" length="7082541" type="audio/mpeg"/>
       <itunes:duration>07:22</itunes:duration>
       <pubDate>Sun, 13 Dec 2026 15:02:23 +0800</pubDate>
+    </item>
+    <item>
+      <title>全球人工智能监管趋严引发全球格局变动</title>
+      <description><![CDATA[今日要点：全球科技与经济聚焦AI云与半导体热潮；中国11月出口增30.2%、高科技部件出口猛增；AI数据中心用电大增、资本支出再创新高；特朗普与东大领导人第四次会晤讨论AI监管与经贸，影响全球规则；Anthropic推动更严格监管，全球格局向巨头集中。]]></description>
+      <itunes:author>woojoo</itunes:author>
+      <author>name='woojoo' email='woojoo10@outlook.com'</author>
+      <guid isPermaLink="false">2178ef1a-dd9d-493b-97dd-36d7dd3df279</guid>
+      <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-14/audio.mp3" length="8409069" type="audio/mpeg"/>
+      <itunes:duration>08:45</itunes:duration>
+      <pubDate>Mon, 14 Dec 2026 15:02:45 +0800</pubDate>
     </item>
   </channel>
 </rss>
