@@ -11,10 +11,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:03:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:05:52 +0000</lastBuildDate>
     <itunes:author>woojoo</itunes:author>
     <managingEditor>woojoo10@outlook.com (woojoo)</managingEditor>
-    <pubDate>Mon, 14 Dec 2026 15:02:45 +0800</pubDate>
+    <pubDate>Tue, 15 Dec 2026 15:05:15 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Tech News"/>
     </itunes:category>
@@ -5487,6 +5487,16 @@ Freedom Fuel诉讼涉400万美元，或影响市场规则。
       <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-14/audio.mp3" length="8409069" type="audio/mpeg"/>
       <itunes:duration>08:45</itunes:duration>
       <pubDate>Mon, 14 Dec 2026 15:02:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>英伟达高管涉向中国输出技术被问询</title>
+      <description><![CDATA[全球要闻：中美欧在工业智能和AI数据厂竞争激化，中国推动自主可控与升级提升全球话语权；美中贸易休战前景不确定，关税与高科技进口仍冲击全球供应链；NVIDIA高层涉向中国技术流向被问询，出口管制或强化；AI基础设施融资承压，成本与回报成风向标；中国制造全球份额达约三分之一，全球供应链格局因此受关注。]]></description>
+      <itunes:author>woojoo</itunes:author>
+      <author>name='woojoo' email='woojoo10@outlook.com'</author>
+      <guid isPermaLink="false">b622a40e-c968-4673-a073-2ab3b52b9be2</guid>
+      <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-15/audio.mp3" length="7439661" type="audio/mpeg"/>
+      <itunes:duration>07:44</itunes:duration>
+      <pubDate>Tue, 15 Dec 2026 15:05:15 +0800</pubDate>
     </item>
   </channel>
 </rss>
