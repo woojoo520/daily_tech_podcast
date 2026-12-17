@@ -11,10 +11,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:04:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:04:19 +0000</lastBuildDate>
     <itunes:author>woojoo</itunes:author>
     <managingEditor>woojoo10@outlook.com (woojoo)</managingEditor>
-    <pubDate>Wed, 16 Dec 2026 15:03:52 +0800</pubDate>
+    <pubDate>Thu, 17 Dec 2026 15:03:27 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Tech News"/>
     </itunes:category>
@@ -5507,6 +5507,16 @@ Freedom Fuel诉讼涉400万美元，或影响市场规则。
       <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-16/audio.mp3" length="6247917" type="audio/mpeg"/>
       <itunes:duration>06:30</itunes:duration>
       <pubDate>Wed, 16 Dec 2026 15:03:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>中国加强稀土锂出口管制扰动全球供应链</title>
+      <description><![CDATA[要闻速览：苹果-美光85亿美元内存协议将促美国产业升级、端到端供应链与AI/5G应用；STMicro与AWS签激光器供货，云端AI传输提速；中国加强稀土、锂出口管制引发全球材料紧张与供应链再配置；日本AI出口增长支撑全球半导体设备；美国赤字上升、持美债格局波动冲击全球资本市场；中国创纪录贸易顺差推动全球格局再调整；未来原材料供给风险需警惕。]]></description>
+      <itunes:author>woojoo</itunes:author>
+      <author>name='woojoo' email='woojoo10@outlook.com'</author>
+      <guid isPermaLink="false">bad13bce-a204-41c8-aa99-f5ad90e1c6e9</guid>
+      <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-17/audio.mp3" length="7501869" type="audio/mpeg"/>
+      <itunes:duration>07:48</itunes:duration>
+      <pubDate>Thu, 17 Dec 2026 15:03:27 +0800</pubDate>
     </item>
   </channel>
 </rss>
