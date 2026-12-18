@@ -11,10 +11,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 17 Dec 2026 07:04:19 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:06:33 +0000</lastBuildDate>
     <itunes:author>woojoo</itunes:author>
     <managingEditor>woojoo10@outlook.com (woojoo)</managingEditor>
-    <pubDate>Thu, 17 Dec 2026 15:03:27 +0800</pubDate>
+    <pubDate>Fri, 18 Dec 2026 15:06:02 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Tech News"/>
     </itunes:category>
@@ -5517,6 +5517,16 @@ Freedom Fuel诉讼涉400万美元，或影响市场规则。
       <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-17/audio.mp3" length="7501869" type="audio/mpeg"/>
       <itunes:duration>07:48</itunes:duration>
       <pubDate>Thu, 17 Dec 2026 15:03:27 +0800</pubDate>
+    </item>
+    <item>
+      <title>美收紧对华高端人工智能芯片出口冲全球链</title>
+      <description><![CDATA[全球科技经济要闻速览：美拟加强对华Nvidia高端AI芯片出口与远程访问管控，冲击全球AI产业链。东大领导人G20提出全球增长新方案，主张开放与数字化协同。中国AI应用加速全球扩展，算力成为长期护城河；海南自贸港一周年开放成效显著；澳门2027博彩收入目标2400亿澳门元，区域经济受益。数字平台监管趋严、全球数字贸易新规则渐成；5G+工业互联网推动制造业智能化升级，全球产业链协同受益。]]></description>
+      <itunes:author>woojoo</itunes:author>
+      <author>name='woojoo' email='woojoo10@outlook.com'</author>
+      <guid isPermaLink="false">83d6c268-8c93-4457-8ae6-32d3e7aedf5e</guid>
+      <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-18/audio.mp3" length="7193709" type="audio/mpeg"/>
+      <itunes:duration>07:29</itunes:duration>
+      <pubDate>Fri, 18 Dec 2026 15:06:02 +0800</pubDate>
     </item>
   </channel>
 </rss>
