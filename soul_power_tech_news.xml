@@ -11,10 +11,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:06:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:03:17 +0000</lastBuildDate>
     <itunes:author>woojoo</itunes:author>
     <managingEditor>woojoo10@outlook.com (woojoo)</managingEditor>
-    <pubDate>Fri, 18 Dec 2026 15:06:02 +0800</pubDate>
+    <pubDate>Sat, 19 Dec 2026 15:02:40 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Tech News"/>
     </itunes:category>
@@ -5527,6 +5527,16 @@ Freedom Fuel诉讼涉400万美元，或影响市场规则。
       <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-18/audio.mp3" length="7193709" type="audio/mpeg"/>
       <itunes:duration>07:29</itunes:duration>
       <pubDate>Fri, 18 Dec 2026 15:06:02 +0800</pubDate>
+    </item>
+    <item>
+      <title>华为Ascend出货破百万</title>
+      <description><![CDATA[全球科技财经要闻：美对华AI芯片出口再紧，中国华为Ascend芯片出货破百万、明年再增；Micron AI存储需求旺，Q1营收大增但对后市谨慎；美股因AI反弹走强；监管趋严，OpenAI盈利压力与融资缺口受关注；美列47家厂商黑名单冲击云/数据中心；鸿海芯片盗案暴露产业链安全；美国车用安全法推动中资车企全球布局调整；Anthropic纳入纳斯达克100，AI进入主流资本市场。]]></description>
+      <itunes:author>woojoo</itunes:author>
+      <author>name='woojoo' email='woojoo10@outlook.com'</author>
+      <guid isPermaLink="false">c1c69970-b0ad-4003-a3f6-f10ee77ed0e1</guid>
+      <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-19/audio.mp3" length="5886189" type="audio/mpeg"/>
+      <itunes:duration>06:07</itunes:duration>
+      <pubDate>Sat, 19 Dec 2026 15:02:40 +0800</pubDate>
     </item>
   </channel>
 </rss>
