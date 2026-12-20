@@ -11,10 +11,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Sat, 19 Dec 2026 07:03:17 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:04:06 +0000</lastBuildDate>
     <itunes:author>woojoo</itunes:author>
     <managingEditor>woojoo10@outlook.com (woojoo)</managingEditor>
-    <pubDate>Sat, 19 Dec 2026 15:02:40 +0800</pubDate>
+    <pubDate>Sun, 20 Dec 2026 15:03:42 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Tech News"/>
     </itunes:category>
@@ -5537,6 +5537,16 @@ Freedom Fuel诉讼涉400万美元，或影响市场规则。
       <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-19/audio.mp3" length="5886189" type="audio/mpeg"/>
       <itunes:duration>06:07</itunes:duration>
       <pubDate>Sat, 19 Dec 2026 15:02:40 +0800</pubDate>
+    </item>
+    <item>
+      <title>中美日科技竞争升级AI半导体成新高地</title>
+      <description><![CDATA[要点速览：国产自动驾驶芯片全球化，软硬件协同与供应链韧性成核心；半导体市场震荡与美中贸易摩擦升级；北斗全球升级与广泛出海；煤炭需求创新高、能源与供应链风险并存；美联储再加息，中国稳增长与人民币国际化并举；欧中制造竞争与稀土供应链焦点；国家超算平台提升全球AI与科学创新；中美日科技竞争升级，AI/半导体/存储成新高地。]]></description>
+      <itunes:author>woojoo</itunes:author>
+      <author>name='woojoo' email='woojoo10@outlook.com'</author>
+      <guid isPermaLink="false">3535b1e8-5f45-43bd-8994-c369e43bab81</guid>
+      <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-20/audio.mp3" length="9012141" type="audio/mpeg"/>
+      <itunes:duration>09:23</itunes:duration>
+      <pubDate>Sun, 20 Dec 2026 15:03:42 +0800</pubDate>
     </item>
   </channel>
 </rss>
