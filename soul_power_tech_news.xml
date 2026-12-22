@@ -11,10 +11,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 07:04:23 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:05:03 +0000</lastBuildDate>
     <itunes:author>woojoo</itunes:author>
     <managingEditor>woojoo10@outlook.com (woojoo)</managingEditor>
-    <pubDate>Mon, 21 Dec 2026 15:03:48 +0800</pubDate>
+    <pubDate>Tue, 22 Dec 2026 15:04:08 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Tech News"/>
     </itunes:category>
@@ -5557,6 +5557,16 @@ Freedom Fuel诉讼涉400万美元，或影响市场规则。
       <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-21/audio.mp3" length="5857965" type="audio/mpeg"/>
       <itunes:duration>06:06</itunes:duration>
       <pubDate>Mon, 21 Dec 2026 15:03:48 +0800</pubDate>
+    </item>
+    <item>
+      <title>美国加强人工智能芯片出口管制</title>
+      <description><![CDATA[要闻速览：LongBio推动LP-003三期对比Omalizumab，或冲击全球抗过敏药格局；美国加强AI芯片出口管制，MATCH促盟国协同，中国加速数字基础设施与大模型生态布局；高盛等入股中国电网设备，十五五投资逾5万亿，全球化扩张提速；锂电储能税改、新能源汽车销量创新高，产业升级获益；中美经贸对话推进，互惠减税与AI沟通机制落地。]]></description>
+      <itunes:author>woojoo</itunes:author>
+      <author>name='woojoo' email='woojoo10@outlook.com'</author>
+      <guid isPermaLink="false">cff2b861-379e-4e76-83d5-4819df39285a</guid>
+      <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-22/audio.mp3" length="7939629" type="audio/mpeg"/>
+      <itunes:duration>08:16</itunes:duration>
+      <pubDate>Tue, 22 Dec 2026 15:04:08 +0800</pubDate>
     </item>
   </channel>
 </rss>
