@@ -11,10 +11,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:05:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:06:51 +0000</lastBuildDate>
     <itunes:author>woojoo</itunes:author>
     <managingEditor>woojoo10@outlook.com (woojoo)</managingEditor>
-    <pubDate>Tue, 22 Dec 2026 15:04:08 +0800</pubDate>
+    <pubDate>Wed, 23 Dec 2026 15:06:12 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Tech News"/>
     </itunes:category>
@@ -5567,6 +5567,16 @@ Freedom Fuel诉讼涉400万美元，或影响市场规则。
       <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-22/audio.mp3" length="7939629" type="audio/mpeg"/>
       <itunes:duration>08:16</itunes:duration>
       <pubDate>Tue, 22 Dec 2026 15:04:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>美国最严芯片管制引全球震荡</title>
+      <description><![CDATA[全球要闻聚焦：人工智能驱动金融网络攻击升级，欧美支付系统风险上升；美国通过史上最严人工智能芯片出口管制，全球半导体格局震荡。中国新能源车出口快速攀升，欧洲与新兴市场获益，能源转型与降本提速。东大领导人推动全球供应链互联与多边合作，中国在全球投资与产能布局持续强化。后量子密码降落全球，终端安全升级，国产大模型全球化加速。]]></description>
+      <itunes:author>woojoo</itunes:author>
+      <author>name='woojoo' email='woojoo10@outlook.com'</author>
+      <guid isPermaLink="false">cc56d617-bf1f-417e-bf8f-78a770e9887c</guid>
+      <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-23/audio.mp3" length="8377389" type="audio/mpeg"/>
+      <itunes:duration>08:43</itunes:duration>
+      <pubDate>Wed, 23 Dec 2026 15:06:12 +0800</pubDate>
     </item>
   </channel>
 </rss>
