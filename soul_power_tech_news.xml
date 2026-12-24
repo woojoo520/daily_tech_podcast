@@ -11,10 +11,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Wed, 23 Dec 2026 07:06:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:17:39 +0000</lastBuildDate>
     <itunes:author>woojoo</itunes:author>
     <managingEditor>woojoo10@outlook.com (woojoo)</managingEditor>
-    <pubDate>Wed, 23 Dec 2026 15:06:12 +0800</pubDate>
+    <pubDate>Thu, 24 Dec 2026 15:14:24 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Tech News"/>
     </itunes:category>
@@ -5577,6 +5577,16 @@ Freedom Fuel诉讼涉400万美元，或影响市场规则。
       <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-23/audio.mp3" length="8377389" type="audio/mpeg"/>
       <itunes:duration>08:43</itunes:duration>
       <pubDate>Wed, 23 Dec 2026 15:06:12 +0800</pubDate>
+    </item>
+    <item>
+      <title>Grok47推理速率翻倍成本减半</title>
+      <description><![CDATA[要点：SpaceXAI发布Grok 4.7，推理速率2倍、成本降半，对全球AI基础设施和中国生态影响深远；欧盟EUDI Wallet全面推行，跨境数字身份认证提速，利好中国企业出海与全球电商合规；美方失业金降至低位、核心PCE回落，全球经济呈软着陆信号；海南矿业完成重大重组，稀有金属与新能源供应链格局料重塑；腾讯QClaw云停运，国内AI办公生态洗牌；腾讯专有云全栈云落地，政企云竞争升级，国产云基建示范明显。]]></description>
+      <itunes:author>woojoo</itunes:author>
+      <author>name='woojoo' email='woojoo10@outlook.com'</author>
+      <guid isPermaLink="false">e92de2c6-29a3-4d45-9b9a-7ff8745a28a2</guid>
+      <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-24/audio.mp3" length="7955757" type="audio/mpeg"/>
+      <itunes:duration>08:17</itunes:duration>
+      <pubDate>Thu, 24 Dec 2026 15:14:24 +0800</pubDate>
     </item>
   </channel>
 </rss>
