@@ -11,10 +11,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 07:17:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:18:45 +0000</lastBuildDate>
     <itunes:author>woojoo</itunes:author>
     <managingEditor>woojoo10@outlook.com (woojoo)</managingEditor>
-    <pubDate>Thu, 24 Dec 2026 15:14:24 +0800</pubDate>
+    <pubDate>Fri, 25 Dec 2026 15:15:06 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Tech News"/>
     </itunes:category>
@@ -5587,6 +5587,16 @@ Freedom Fuel诉讼涉400万美元，或影响市场规则。
       <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-24/audio.mp3" length="7955757" type="audio/mpeg"/>
       <itunes:duration>08:17</itunes:duration>
       <pubDate>Thu, 24 Dec 2026 15:14:24 +0800</pubDate>
+    </item>
+    <item>
+      <title>全球人工智能投资引领经济新周期</title>
+      <description><![CDATA[全球要闻：美联储进入加息-降息周期，2027年全球GDP增2.8%、核心通胀2.4%。AI投资成主线，ChatGPT生态覆盖800万开发者、8亿用户，推动AI原生商业。能源与AI共振驱动新周期，西部电网进入应急；美中缓和延期至2027年7月，LNG格局再塑；AI黑客工具扩散，中国企业加强防护。]]></description>
+      <itunes:author>woojoo</itunes:author>
+      <author>name='woojoo' email='woojoo10@outlook.com'</author>
+      <guid isPermaLink="false">aa616e6f-1814-45e9-9580-da3908bf68c8</guid>
+      <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-25/audio.mp3" length="8213229" type="audio/mpeg"/>
+      <itunes:duration>08:33</itunes:duration>
+      <pubDate>Fri, 25 Dec 2026 15:15:06 +0800</pubDate>
     </item>
   </channel>
 </rss>
