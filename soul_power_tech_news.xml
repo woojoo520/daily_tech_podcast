@@ -11,10 +11,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 27 Dec 2026 07:07:30 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:07:02 +0000</lastBuildDate>
     <itunes:author>woojoo</itunes:author>
     <managingEditor>woojoo10@outlook.com (woojoo)</managingEditor>
-    <pubDate>Sun, 27 Dec 2026 15:06:49 +0800</pubDate>
+    <pubDate>Tue, 29 Dec 2026 15:06:38 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Tech News"/>
     </itunes:category>
@@ -5607,6 +5607,16 @@ Freedom Fuel诉讼涉400万美元，或影响市场规则。
       <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-27/audio.mp3" length="8167725" type="audio/mpeg"/>
       <itunes:duration>08:30</itunes:duration>
       <pubDate>Sun, 27 Dec 2026 15:06:49 +0800</pubDate>
+    </item>
+    <item>
+      <title>全球债务激增美赤字攀升中国成稳定锚</title>
+      <description><![CDATA[全球债务与美财政赤字创高，全球风险上升，中国成稳定锚。日本电动航空突破或重塑全球供应链，AI资产管理与数字治理成为新焦点，能源高企与区域供应链分化加剧全球压力。半导体股息与AI政策牵动全球资产配置，债券市场与流动性再配置。]]></description>
+      <itunes:author>woojoo</itunes:author>
+      <author>name='woojoo' email='woojoo10@outlook.com'</author>
+      <guid isPermaLink="false">99eaea3e-dc6f-4a22-818a-9a5f3852e426</guid>
+      <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-29/audio.mp3" length="8128557" type="audio/mpeg"/>
+      <itunes:duration>08:27</itunes:duration>
+      <pubDate>Tue, 29 Dec 2026 15:06:38 +0800</pubDate>
     </item>
   </channel>
 </rss>
