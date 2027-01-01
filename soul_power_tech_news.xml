@@ -11,10 +11,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 31 Dec 2026 07:13:50 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:04:14 +0000</lastBuildDate>
     <itunes:author>woojoo</itunes:author>
     <managingEditor>woojoo10@outlook.com (woojoo)</managingEditor>
-    <pubDate>Thu, 31 Dec 2026 15:12:55 +0800</pubDate>
+    <pubDate>Fri, 01 Jan 2027 15:03:36 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Tech News"/>
     </itunes:category>
@@ -5627,6 +5627,16 @@ Freedom Fuel诉讼涉400万美元，或影响市场规则。
       <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2026-12-31/audio.mp3" length="8824365" type="audio/mpeg"/>
       <itunes:duration>09:11</itunes:duration>
       <pubDate>Thu, 31 Dec 2026 15:12:55 +0800</pubDate>
+    </item>
+    <item>
+      <title>美方对华高端AI芯片禁运</title>
+      <description><![CDATA[美通过AI芯片出口管制法，禁向中国出口顶级芯片，Nvidia等受冲击。加拿大关税升至50%，欧中拟增10%/20%超额关税，供应链承压。中国新能源车渗透率提升，2035年或达85%；英国加强高耗能企业减碳。全球经济面临高利率、通胀与美元升值挑战，需提升效率与风险管控。]]></description>
+      <itunes:author>woojoo</itunes:author>
+      <author>name='woojoo' email='woojoo10@outlook.com'</author>
+      <guid isPermaLink="false">296d54bf-7e74-4e84-b15e-59a29cc4ec47</guid>
+      <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2027-01-01/audio.mp3" length="5721453" type="audio/mpeg"/>
+      <itunes:duration>05:57</itunes:duration>
+      <pubDate>Fri, 01 Jan 2027 15:03:36 +0800</pubDate>
     </item>
   </channel>
 </rss>
