@@ -11,10 +11,10 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-podgen v1.1.0 https://podgen.readthedocs.org</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Fri, 01 Jan 2027 07:04:14 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:05:59 +0000</lastBuildDate>
     <itunes:author>woojoo</itunes:author>
     <managingEditor>woojoo10@outlook.com (woojoo)</managingEditor>
-    <pubDate>Fri, 01 Jan 2027 15:03:36 +0800</pubDate>
+    <pubDate>Sat, 02 Jan 2027 15:04:59 +0800</pubDate>
     <itunes:category text="News">
       <itunes:category text="Tech News"/>
     </itunes:category>
@@ -5637,6 +5637,16 @@ Freedom Fuel诉讼涉400万美元，或影响市场规则。
       <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2027-01-01/audio.mp3" length="5721453" type="audio/mpeg"/>
       <itunes:duration>05:57</itunes:duration>
       <pubDate>Fri, 01 Jan 2027 15:03:36 +0800</pubDate>
+    </item>
+    <item>
+      <title>美新出口管制生效全球半导体格局再洗牌</title>
+      <description><![CDATA[本期要点：美国《出口管制现代化法案》已生效，对中国及盟友高端芯片出口设限并追踪，全球半导体格局再洗牌；中美稀土与多晶硅对抗升级，欧盟推动多源与本地化，全球供应链进一步分化；AI基建投资达1.2万亿美元，中国推进供应链多元化与自研；中美AI/开源模型博弈加剧，日韩东南亚受益。]]></description>
+      <itunes:author>woojoo</itunes:author>
+      <author>name='woojoo' email='woojoo10@outlook.com'</author>
+      <guid isPermaLink="false">0a886865-70dd-4433-808b-00ad28e660f3</guid>
+      <enclosure url="https://raw.githubusercontent.com/woojoo520/daily_tech_podcast/refs/heads/main/episodes/2027-01-02/audio.mp3" length="8315181" type="audio/mpeg"/>
+      <itunes:duration>08:39</itunes:duration>
+      <pubDate>Sat, 02 Jan 2027 15:04:59 +0800</pubDate>
     </item>
   </channel>
 </rss>
